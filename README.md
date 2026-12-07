@@ -129,6 +129,7 @@ A curated list of repositories related to fluid dynamics.
 - [byuflowlab/FLOWUnsteady](https://github.com/byuflowlab/FLOWUnsteady) - Mixed-fidelity unsteady aerodynamics and aeroacoustics. ![julia](logo/julia.svg)
 - [Applied-Scientific-Research/Omega2D](https://github.com/Applied-Scientific-Research/Omega2D) - Two-dimensional flow solver with GUI using vortex particle and boundary element methods. ![C++](logo/cpp.svg)
 - [camUrban/PteraSoftware](https://github.com/camUrban/PteraSoftware) - A fast, easy-to-use, and open-source software package for analyzing flapping-wing flight. ![Python](logo/Python.svg)
+- [cmccomb/wavebody](https://github.com/cmccomb/wavebody) - Rust boundary-element solver for first-order radiation and wave excitation of a single rigid body in deep water.
 
 ### Immersed Boundary Methods (IBM)
 
