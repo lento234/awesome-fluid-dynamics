@@ -236,6 +236,7 @@ A curated list of repositories related to fluid dynamics.
 - [belson17/modred](https://github.com/belson17/modred) - An easy-to-use and parallelized library for finding modal decompositions and reduced-order models. ![Python](logo/Python.svg)
 - [Astroua/TurbuStat](https://github.com/Astroua/TurbuStat) - Statistics of Turbulence Python Package. ![Python](logo/Python.svg)
 - [SURGroup/UQpy](https://github.com/SURGroup/UQpy) - UQpy (Uncertainty Quantification with python) is a general purpose Python toolbox for modeling uncertainty in physical and mathematical systems. ![Python](logo/Python.svg) [![Jupyter](logo/Jupyter.svg)](https://github.com/SURGroup/UQpy/search?l=jupyter-notebook)
+- [cfd-profile-audit](https://github.com/hengyuhang61-creator/research-decision-engine/tree/main/tools/cfd-profile-audit) - Audits common data support, physical definitions and interpolation gaps when comparing CFD profiles with reference data. ![Python](logo/Python.svg)
 - [haller-group/LCStool](https://github.com/haller-group/LCStool) - LCStool: LCS Tool is a computational engine for analyzing fluid flows by extracting their most influential material surfaces, Lagrangian Coherent Structures. ![MATLAB](logo/MATLAB.svg)
 
 
