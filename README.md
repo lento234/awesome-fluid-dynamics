@@ -199,6 +199,7 @@ A curated list of repositories related to fluid dynamics.
 
 - [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) - Play with fluids in your browser (works even on mobile). ![JavaScript](logo/JavaScript.svg)
 - [doyubkim/fluid-engine-dev](https://github.com/doyubkim/fluid-engine-dev) - Fluid simulation engine for computer graphics applications. ![C++](logo/cpp.svg)
+- [opencodepers/openember](https://github.com/opencodepers/openember) - Real-time smoke and fire simulator: a 3D grid fluid solver, node graph and renderer, as a desktop GPU app and a browser build in Rust and WebAssembly. ![Rust](logo/rust.svg)
 
 ### Other Techniques
 
